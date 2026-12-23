@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>HagakiAtenaMissTenkenKoubou</RootNamespace>
+    <AssemblyName>HagakiAtenaMissTenkenKoubou</AssemblyName>
+    <StartupObject>HagakiAtenaMissTenkenKoubou.Program</StartupObject>
+    <Version>1.0.0</Version>
+    <Product>はがき宛名ミス点検工房 (無料版)</Product>
+    <Description>年賀状等の宛名印刷ソフトへ渡す前の住所録CSVを読み、敬称ミス・連名敬称・喪中フラグ・重複登録・郵便番号と都道府県の食い違いを日本語の理由付きで一覧診断するWindowsツール (無料版、印刷機能なし)</Description>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <MyType>Empty</MyType>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+</Project>
